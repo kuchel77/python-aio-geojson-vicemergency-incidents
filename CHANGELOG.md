@@ -1,4 +1,8 @@
 # Changes
+## 0.8 (16/12/2024)
+
+Fix a bug with the date processing. 
+
 ## 0.7 (25/01/2024)
 
 Adjust " to ' in the markdown section so that it doesn't break when trying to use it with JSON and webhoooks.
