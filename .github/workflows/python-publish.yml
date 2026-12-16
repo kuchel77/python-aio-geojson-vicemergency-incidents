@@ -42,7 +42,7 @@ jobs:
         - name: Retrieve release distributions
           uses: actions/download-artifact@v5
           with:
-            name: release-dists
+            name: python-package-distributions
             path: dist/
 
         - name: Publish release distributions to PyPI
